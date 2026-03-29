@@ -1,0 +1,11 @@
+{
+  "name": "repro-unified-latex-ts6",
+  "type": "module",
+  "scripts": {
+    "start": "tsc"
+  },
+  "devDependencies": {
+    "@unified-latex/unified-latex-types": "1.8.0",
+    "typescript": "6.0.2"
+  }
+}
